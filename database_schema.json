@@ -1,0 +1,75 @@
+{
+    "tables": [
+        {
+            "name": "customers",
+            "columns": {
+                "customer_id": "int",
+                "name": "string",
+                "email": "string",
+                "phone": "string",
+                "address": "string",
+                "created_at": "datetime"
+            }
+        },
+        {
+            "name": "orders",
+            "columns": {
+                "order_id": "int",
+                "customer_id": "int",
+                "order_date": "date",
+                "amount": "float",
+                "status": "string",
+                "payment_method": "string"
+            }
+        },
+        {
+            "name": "products",
+            "columns": {
+                "product_id": "int",
+                "product_name": "string",
+                "price": "float",
+                "category": "string",
+                "stock_quantity": "int"
+            }
+        },
+        {
+            "name": "order_items",
+            "columns": {
+                "order_item_id": "int",
+                "order_id": "int",
+                "product_id": "int",
+                "quantity": "int",
+                "subtotal": "float"
+            }
+        },
+        {
+            "name": "payments",
+            "columns": {
+                "payment_id": "int",
+                "order_id": "int",
+                "payment_date": "datetime",
+                "amount": "float",
+                "payment_status": "string"
+            }
+        },
+        {
+            "name": "reviews",
+            "columns": {
+                "review_id": "int",
+                "customer_id": "int",
+                "product_id": "int",
+                "rating": "int",
+                "comment": "string",
+                "review_date": "datetime"
+            }
+        },
+        {
+            "name": "categories",
+            "columns": {
+                "category_id": "int",
+                "category_name": "string",
+                "description": "string"
+            }
+        }
+    ]
+}
